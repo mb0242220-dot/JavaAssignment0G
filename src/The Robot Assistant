@@ -1,0 +1,26 @@
+public class Hello_World {
+        public static void main(String[] args) {
+            int a = 6 ; // input
+            int b = 7 ;
+            int op = 3 ;
+
+
+
+           if( op==1 )
+           {
+               System.out.println(a+b);
+           }
+           else if( op==3)
+           {
+               System.out.println(a*b);
+           }
+           else if( op==4)
+           {
+               System.out.println(a/b);
+           }
+           else
+           {
+               System.out.println(0);
+           }
+        }
+}
