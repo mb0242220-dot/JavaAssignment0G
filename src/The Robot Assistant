@@ -1,6 +1,6 @@
 public class Hello_World {
         public static void main(String[] args) {
-            int a = 6 ; // input
+            int a = 6  ; // input
             int b = 7 ;
             int op = 3 ;
 
